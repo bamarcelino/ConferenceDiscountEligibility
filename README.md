@@ -1,6 +1,6 @@
 # Conference Discount Eligibility
 
-`Conference Discount Eligibility` is a scheduled-conference-scoped plugin for **Leconfe 1.4.6, 1.5.0 and 1.5.1**. It applies server-side automatic eligibility discounts and secure payment-page coupons to both native Leconfe fee types: Participant Payment and Submission Payment. The official **Paypal Payment 1.1.0** plugin remains the only PayPal gateway and remains responsible for every positive-value checkout, return/cancellation processing, and PayPal transaction metadata. When a valid discount reduces the complete native Payment total to zero, the plugin completes that Payment through Leconfe's native `fulfillQueued()` method with `payment_method = full_discount`, without opening PayPal.
+`Conference Discount Eligibility` is a scheduled-conference-scoped plugin for **Leconfe 1.4.6 and 1.5.0 to 1.5.3**. It applies server-side automatic eligibility discounts and secure payment-page coupons to both native Leconfe fee types: Participant Payment and Submission Payment. The official **Paypal Payment 1.1.0** plugin remains the only PayPal gateway and remains responsible for every positive-value checkout, return/cancellation processing, and PayPal transaction metadata. When a valid discount reduces the complete native Payment total to zero, the plugin completes that Payment through Leconfe's native `fulfillQueued()` method with `payment_method = full_discount`, without opening PayPal.
 
 ## Included capabilities
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.4.2 - 2026-12-01 - Leconfe 1.5.2 and 1.5.3 Compatibility
+
+- Added explicit compatibility with Leconfe 1.5.2 and 1.5.3 while preserving support for 1.5.1, 1.5.0 and 1.4.6.
+- Root cause addressed: the 1.4.1 compatibility guard accepts only the listed versions and rejects 1.5.3 during Scheduled Conference boot, which produces HTTP 500 responses after a core upgrade.
+- Verified against the official Leconfe tags: `app/Managers/PaymentManager.php` is identical in 1.5.1, 1.5.2 and 1.5.3, so the `queue()` and `fulfillQueued()` contract used by the plugin is unchanged.
+- No change to discount rules, coupons, institutional domains, audit log or the payment flow. No database migration.
+
 ## 1.4.1 - 2026-09-09 - Leconfe 1.5.1 Compatibility
 
 - Added explicit compatibility with Leconfe 1.5.1 while preserving support for Leconfe 1.5.0 and 1.4.6.

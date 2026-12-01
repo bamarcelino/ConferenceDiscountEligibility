@@ -11,8 +11,8 @@ use RuntimeException;
 
 final class CompatibilityGuard
 {
-    public const TARGET_LECONFE_VERSION = '1.5.1';
-    public const SUPPORTED_LECONFE_VERSIONS = ['1.4.6', '1.5.0', '1.5.1'];
+    public const TARGET_LECONFE_VERSION = '1.5.3';
+    public const SUPPORTED_LECONFE_VERSIONS = ['1.4.6', '1.5.0', '1.5.1', '1.5.2', '1.5.3'];
     public const TARGET_PAYPAL_VERSION = '1.1.0';
 
     // Historical 1.4.0 source-contract markers retained for the legacy regression suite:

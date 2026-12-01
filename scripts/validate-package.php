@@ -35,6 +35,7 @@ $required = [
     'SECURITY.md',
     'UPGRADE-1.4.0.md',
     'UPGRADE-1.4.1.md',
+    'UPGRADE-1.4.2.md',
     'sample-discount-import.csv',
 ];
 $errors = [];
@@ -51,8 +52,8 @@ if (is_dir($root . '/ConferenceDiscountEligibility')) {
     $errors[] = 'Duplicate nested root folder detected.';
 }
 $manifest = (string) file_get_contents($root . '/index.yaml');
-if (! preg_match('/^version:\s*"1\.4\.1"\s*$/m', $manifest)) {
-    $errors[] = 'Manifest version is not 1.4.1.';
+if (! preg_match('/^version:\s*"1\.4\.2"\s*$/m', $manifest)) {
+    $errors[] = 'Manifest version is not 1.4.2.';
 }
 if (! str_contains($manifest, 'sitewide: true')) {
     $errors[] = 'Manifest must use sitewide discovery and enablement on supported Leconfe releases.';
@@ -61,4 +62,4 @@ if ($errors !== []) {
     fwrite(STDERR, implode("\n", $errors) . "\n");
     exit(1);
 }
-echo "Package structure valid for Conference Discount Eligibility 1.4.1: one root folder; index.php and index.yaml are at the expected level.\n";
+echo "Package structure valid for Conference Discount Eligibility 1.4.2: one root folder; index.php and index.yaml are at the expected level.\n";

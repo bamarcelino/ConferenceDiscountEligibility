@@ -2,7 +2,7 @@
 
 ## Compatibility
 
-- Leconfe 1.4.6, 1.5.0 or 1.5.1
+- Leconfe 1.4.6, 1.5.0, 1.5.1, 1.5.2 or 1.5.3
 - Paypal Payment 1.1.0
 - PHP compatible with the target Leconfe installation
 - Laravel, Filament, and Livewire versions bundled by a supported Leconfe release
